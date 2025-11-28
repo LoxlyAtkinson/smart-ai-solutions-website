@@ -1,0 +1,48 @@
+{
+  "id": "data-analytics-reporting-johannesburg",
+  "service": "Data Analytics & Reporting",
+  "serviceSlug": "data-analytics-reporting",
+  "location": "Johannesburg",
+  "locationSlug": "johannesburg",
+  "serviceNiche": "Business Intelligence & Analytics",
+  "province": "Gauteng",
+  "pageTitle": "Data Analytics Johannesburg - Real-Time Business Intelligence | Smart AI",
+  "metaDescription": "Data analytics and reporting for Johannesburg businesses. AI-powered dashboards, data pipelines, real-time insights. Transform data into decisions.",
+  "heroHeadline": "Data Analytics & Reporting Johannesburg - Transform Data Into Decisions",
+  "heroSubheadline": "AI-powered dashboards, automated reporting, and real-time business intelligence for Johannesburg enterprises.",
+  "description": "Unlock the value of your data with Data Analytics & Reporting in Johannesburg. Smart AI Solutions builds AI-powered analytics solutions that transform raw data into actionable business insights. From real-time dashboards to automated report generation, we help Johannesburg businesses make data-driven decisions.\n\nServing enterprises across Sandton, Rosebank, and the greater Gauteng area, our analytics solutions connect to your existing systems, process data in real-time, and surface the insights that matter most. Stop making decisions based on gut feeling - start leveraging AI-powered analytics.",
+  "shortDescription": "Data analytics for Johannesburg businesses. AI-powered dashboards, automated reporting, real-time insights. Transform data into business decisions.",
+  "benefits": [
+    {"title": "Real-Time Dashboards", "description": "Live business intelligence updating as your data changes."},
+    {"title": "Automated Reporting", "description": "AI generates and distributes reports on schedule, no manual work."},
+    {"title": "Data Integration", "description": "Connect all your systems - ERP, CRM, POS - into a single view."},
+    {"title": "AI-Powered Insights", "description": "Machine learning identifies trends and anomalies automatically."},
+    {"title": "Self-Service Analytics", "description": "Empower teams to explore data without technical expertise."},
+    {"title": "Executive Scorecards", "description": "KPI tracking and performance monitoring for leadership."}
+  ],
+  "priceRange": "R40,000 - R150,000 setup | Monthly: R8,000 - R30,000",
+  "qualifications": ["Power BI & Tableau Certified", "Data Engineering Experts", "SQL & Python Specialists"],
+  "yearsExperience": 7,
+  "guarantees": ["Data accuracy SLA", "Dashboard performance guarantees", "Training included"],
+  "clientResults": [
+    {"metric": "80% faster reporting", "description": "Enterprise eliminated manual report creation with automation"},
+    {"metric": "R1.5M savings identified", "description": "Retail chain discovered cost optimization opportunities in data"},
+    {"metric": "Real-time visibility", "description": "Logistics company gained live operational dashboards"}
+  ],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1920&q=80", "alt": "Data analytics dashboard Johannesburg"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Business intelligence charts"},
+      {"url": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Data visualization"}
+    ]
+  },
+  "faq": [
+    {"question": "Which BI tools do you use?", "answer": "We work with Power BI, Tableau, Looker, and custom solutions depending on your needs and existing infrastructure."},
+    {"question": "Can you connect to our existing systems?", "answer": "Yes, we integrate with virtually any data source - databases, APIs, spreadsheets, cloud services, and legacy systems."},
+    {"question": "How long does implementation take?", "answer": "Basic dashboards can be live in 2-3 weeks. Enterprise-wide analytics platforms take 8-12 weeks."}
+  ],
+  "ctaPhone": "+27 72 283 1551",
+  "ctaEmail": "loxly@smartaisolutions.co.za",
+  "ctaPrimary": "Get Free Data Assessment",
+  "structuredData": {"serviceType": "ProfessionalService", "areaServed": ["Johannesburg", "Gauteng", "South Africa"]}
+}

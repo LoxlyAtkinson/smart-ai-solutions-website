@@ -1,0 +1,48 @@
+{
+  "id": "operations-logistics-ai-durban",
+  "service": "Operations & Logistics AI",
+  "serviceSlug": "operations-logistics-ai",
+  "location": "Durban",
+  "locationSlug": "durban",
+  "serviceNiche": "AI-Powered Operations Management",
+  "province": "KwaZulu-Natal",
+  "pageTitle": "Operations Logistics AI Durban - Port & Supply Chain Optimization | Smart AI",
+  "metaDescription": "AI-powered operations and logistics for Durban businesses. Port optimization, supply chain AI, fleet management. South Africa's busiest port city.",
+  "heroHeadline": "Operations & Logistics AI Durban - Optimize Africa's Busiest Port City",
+  "heroSubheadline": "AI-powered supply chain optimization, route planning, and port logistics for Durban's thriving logistics sector.",
+  "description": "Optimize your operations with Operations & Logistics AI in Durban. As South Africa's busiest port city, Durban's logistics businesses need every competitive advantage. Smart AI Solutions implements AI-powered scheduling, route optimization, inventory management, and predictive maintenance that help you move goods faster and cheaper.\n\nServing port operators, logistics companies, manufacturers, and retailers across KwaZulu-Natal, our operations AI solutions have delivered significant efficiency improvements. From container tracking at the port to last-mile delivery optimization, we bring AI intelligence to every step of your supply chain.",
+  "shortDescription": "Operations & logistics AI for Durban businesses. Port optimization, supply chain AI, route planning. Optimize Africa's busiest port city operations.",
+  "benefits": [
+    {"title": "Port Operations Optimization", "description": "AI-powered scheduling and resource allocation for port operations."},
+    {"title": "Route Optimization", "description": "Intelligent route planning that reduces fuel costs and delivery times."},
+    {"title": "Inventory Intelligence", "description": "Predict demand and optimize stock levels automatically."},
+    {"title": "Fleet Management AI", "description": "Predictive maintenance and driver performance optimization."},
+    {"title": "Real-Time Tracking", "description": "End-to-end visibility across your supply chain."},
+    {"title": "KPI Dashboards", "description": "Operations performance monitoring in real-time."}
+  ],
+  "priceRange": "R50,000 - R250,000 per module | Monthly: R10,000 - R40,000",
+  "qualifications": ["Supply Chain AI Specialists", "Port Operations Experience", "Fleet Management Experts"],
+  "yearsExperience": 7,
+  "guarantees": ["Measurable efficiency improvements", "System integration included", "Training and support"],
+  "clientResults": [
+    {"metric": "R3.5M annual fuel savings", "description": "Logistics company optimized routes with AI"},
+    {"metric": "25% faster port turnaround", "description": "Terminal operator improved container scheduling"},
+    {"metric": "40% reduction in stockouts", "description": "Retailer implemented AI demand forecasting"}
+  ],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&w=1920&q=80", "alt": "Port logistics Durban"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Supply chain dashboard"},
+      {"url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Operations analytics"}
+    ]
+  },
+  "faq": [
+    {"question": "Do you have port operations experience?", "answer": "Yes, we've implemented AI solutions for port operators, shipping companies, and logistics providers in the Durban port area."},
+    {"question": "Can AI optimize our delivery routes?", "answer": "Yes, our route optimization AI considers traffic patterns, delivery windows, vehicle capacity, and driver schedules to minimize costs and improve on-time delivery."},
+    {"question": "How do you integrate with existing systems?", "answer": "We integrate with TMS, WMS, ERP, and fleet management systems to add AI intelligence to your existing operations stack."}
+  ],
+  "ctaPhone": "+27 72 283 1551",
+  "ctaEmail": "loxly@smartaisolutions.co.za",
+  "ctaPrimary": "Get Free Operations Audit",
+  "structuredData": {"serviceType": "ProfessionalService", "areaServed": ["Durban", "KwaZulu-Natal", "South Africa"]}
+}

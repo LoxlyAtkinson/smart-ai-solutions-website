@@ -1,0 +1,48 @@
+{
+  "id": "process-automation-cape-town",
+  "service": "Process Automation",
+  "serviceSlug": "process-automation",
+  "location": "Cape Town",
+  "locationSlug": "cape-town",
+  "serviceNiche": "AI-Powered Workflow & RPA Automation",
+  "province": "Western Cape",
+  "pageTitle": "Process Automation Cape Town - 2000% Productivity Gains | Smart AI",
+  "metaDescription": "AI process automation for Cape Town businesses. RPA, workflow automation, document processing. 2000% productivity improvement. Human-in-the-loop. Free audit.",
+  "heroHeadline": "Process Automation Cape Town - Transform Manual Work Into AI-Powered Efficiency",
+  "heroSubheadline": "Achieve 2000% productivity gains with intelligent automation. RPA, workflow automation, and document processing for Cape Town businesses.",
+  "description": "Eliminate repetitive manual tasks with Process Automation in Cape Town. Smart AI Solutions implements AI-powered automation that handles data entry, document processing, workflow management, and system integrations - freeing your team to focus on high-value work.\n\nOur Cape Town clients have achieved 2000% productivity improvements by automating routine processes. We combine RPA (Robotic Process Automation) with AI capabilities like document understanding, decision-making, and natural language processing. The result: faster processing, fewer errors, and significant cost savings.",
+  "shortDescription": "Process automation for Cape Town businesses. RPA, workflow automation, document processing with AI. 2000% productivity gains. Human-in-the-loop.",
+  "benefits": [
+    {"title": "2000% Productivity Improvement", "description": "Automate tasks that take hours into processes that complete in seconds."},
+    {"title": "Zero Error Processing", "description": "AI eliminates human errors in data entry, calculations, and document processing."},
+    {"title": "Human-in-the-Loop", "description": "Intelligent automation with human oversight for critical decisions."},
+    {"title": "System Integration", "description": "Connect your existing systems - ERP, CRM, accounting - into seamless workflows."},
+    {"title": "Document Intelligence", "description": "AI reads, extracts, and processes documents automatically."},
+    {"title": "24/7 Operation", "description": "Automated processes run around the clock without breaks or delays."}
+  ],
+  "priceRange": "R30,000 - R150,000 per automation | Monthly support: R5,000 - R20,000",
+  "qualifications": ["RPA Certified", "AI/ML Specialists", "Integration Experts"],
+  "yearsExperience": 7,
+  "guarantees": ["Measurable ROI within 90 days", "99.9% uptime SLA", "Free process audit"],
+  "clientResults": [
+    {"metric": "2000% productivity improvement", "description": "Retail client automated inventory reconciliation"},
+    {"metric": "R1.2M annual savings", "description": "Manufacturer automated quality control documentation"},
+    {"metric": "95% time reduction", "description": "Property company automated tenant onboarding"}
+  ],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1920&q=80", "alt": "Process automation dashboard Cape Town"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Workflow automation"},
+      {"url": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Business process optimization"}
+    ]
+  },
+  "faq": [
+    {"question": "What processes can be automated?", "answer": "Data entry, document processing, report generation, system integrations, email handling, invoice processing, and hundreds of other repetitive tasks."},
+    {"question": "How long does automation implementation take?", "answer": "Simple automations can be live in 2-4 weeks. Complex multi-system integrations take 6-12 weeks."},
+    {"question": "Will automation replace my employees?", "answer": "Automation handles repetitive tasks, freeing your team for higher-value work. Most clients redeploy staff to strategic activities."}
+  ],
+  "ctaPhone": "+27 72 283 1551",
+  "ctaEmail": "loxly@smartaisolutions.co.za",
+  "ctaPrimary": "Get Free Process Audit",
+  "structuredData": {"serviceType": "ProfessionalService", "areaServed": ["Cape Town", "Western Cape", "South Africa"]}
+}

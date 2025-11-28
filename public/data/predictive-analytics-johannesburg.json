@@ -1,0 +1,48 @@
+{
+  "id": "predictive-analytics-johannesburg",
+  "service": "Predictive Analytics",
+  "serviceSlug": "predictive-analytics",
+  "location": "Johannesburg",
+  "locationSlug": "johannesburg",
+  "serviceNiche": "Business Intelligence & Data Science",
+  "province": "Gauteng",
+  "pageTitle": "Predictive Analytics Johannesburg - AI-Powered Forecasting | Smart AI",
+  "metaDescription": "Predictive analytics for Johannesburg businesses. AI-powered forecasting, churn prediction, demand planning. 45% churn reduction. Data-driven decisions.",
+  "heroHeadline": "Predictive Analytics Johannesburg - See Your Business Future Clearly",
+  "heroSubheadline": "AI-powered forecasting, churn prediction, and demand planning for Johannesburg enterprises. Make data-driven decisions.",
+  "description": "Unlock the power of Predictive Analytics for your Johannesburg business. Smart AI Solutions builds AI-powered forecasting and prediction models that help you anticipate customer behavior, optimize inventory, detect fraud, and make data-driven decisions before problems occur.\n\nServing Johannesburg's leading enterprises across retail, finance, manufacturing, and services, our predictive analytics solutions have helped clients reduce customer churn by 45%, improve demand forecasting accuracy by 60%, and identify fraud before it impacts their bottom line.",
+  "shortDescription": "Predictive analytics for Johannesburg businesses. AI-powered forecasting, churn prediction, demand planning. Reduce churn 45%. Data-driven decisions.",
+  "benefits": [
+    {"title": "45% Churn Reduction", "description": "Identify at-risk customers before they leave and take proactive retention actions."},
+    {"title": "60% Better Forecasting", "description": "AI models predict demand, sales, and inventory needs with unprecedented accuracy."},
+    {"title": "Real-Time Anomaly Detection", "description": "Spot fraud, equipment failures, and issues before they become costly problems."},
+    {"title": "Revenue Optimization", "description": "Predict which leads will convert and focus resources on high-value opportunities."},
+    {"title": "Risk Assessment", "description": "Quantify and manage business risks with data-driven scoring models."},
+    {"title": "Custom Dashboards", "description": "Visualize predictions and insights in real-time executive dashboards."}
+  ],
+  "priceRange": "R50,000 - R200,000 per model | Monthly monitoring: R8,000 - R25,000",
+  "qualifications": ["Data Science PhDs", "ML Engineers", "Business Intelligence Experts"],
+  "yearsExperience": 8,
+  "guarantees": ["Measurable accuracy improvement", "Model performance monitoring", "Ongoing optimization"],
+  "clientResults": [
+    {"metric": "45% reduction in customer churn", "description": "Subscription business implemented predictive retention targeting"},
+    {"metric": "R4.2M in prevented fraud", "description": "Financial services company deployed real-time fraud detection"},
+    {"metric": "60% demand forecasting improvement", "description": "Retailer optimized inventory with AI predictions"}
+  ],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1920&q=80", "alt": "Predictive analytics dashboard Johannesburg"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Business intelligence charts"},
+      {"url": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Data analytics"}
+    ]
+  },
+  "faq": [
+    {"question": "What data do you need for predictive analytics?", "answer": "We work with your existing data - sales, customer records, transactions, operations data. We assess data quality and recommend improvements if needed."},
+    {"question": "How accurate are predictions?", "answer": "Accuracy depends on data quality and use case. We typically achieve 80-95% accuracy on well-defined problems with good historical data."},
+    {"question": "How long until we see results?", "answer": "Initial models can be deployed in 4-8 weeks. Accuracy improves over time as models learn from new data."}
+  ],
+  "ctaPhone": "+27 72 283 1551",
+  "ctaEmail": "loxly@smartaisolutions.co.za",
+  "ctaPrimary": "Get Free Analytics Assessment",
+  "structuredData": {"serviceType": "ProfessionalService", "areaServed": ["Johannesburg", "Gauteng", "South Africa"]}
+}

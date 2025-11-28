@@ -1,0 +1,48 @@
+{
+  "id": "ai-integration-services-cape-town",
+  "service": "AI Integration Services",
+  "serviceSlug": "ai-integration-services",
+  "location": "Cape Town",
+  "locationSlug": "cape-town",
+  "serviceNiche": "ERP, CRM & System Integration",
+  "province": "Western Cape",
+  "pageTitle": "AI Integration Services Cape Town - Connect Your Systems | Smart AI",
+  "metaDescription": "AI integration services for Cape Town businesses. Connect ERP, CRM, POS systems with AI. Automate data flows. Sage, SAP, Syspro integration experts.",
+  "heroHeadline": "AI Integration Services Cape Town - Connect Your Business Systems",
+  "heroSubheadline": "Integrate ERP, CRM, POS, and legacy systems with AI automation. Sage, SAP, Syspro, and custom system experts.",
+  "description": "Break down data silos with AI Integration Services in Cape Town. Smart AI Solutions connects your business systems - ERP, CRM, POS, accounting, and legacy applications - into seamless, AI-powered workflows. Data flows automatically between systems, processes trigger intelligently, and your team works with unified information.\n\nServing Cape Town businesses running Sage, SAP, Syspro, and custom systems, we specialize in complex integrations that others say are impossible. Our AI layer adds intelligence to integrations - automatically validating data, handling exceptions, and learning to improve over time.",
+  "shortDescription": "AI integration for Cape Town businesses. Connect ERP, CRM, POS systems. Sage, SAP, Syspro experts. Automated data flows and intelligent workflows.",
+  "benefits": [
+    {"title": "System Connectivity", "description": "Connect any system - cloud, on-premise, legacy, custom - into unified workflows."},
+    {"title": "AI-Powered Validation", "description": "Intelligent data validation catches errors before they propagate."},
+    {"title": "Real-Time Sync", "description": "Data updates across systems instantly, not in nightly batches."},
+    {"title": "Exception Handling", "description": "AI handles edge cases and learns to resolve issues automatically."},
+    {"title": "Audit Trails", "description": "Complete visibility into what data moved where and when."},
+    {"title": "Scalable Architecture", "description": "Integrations that grow with your business volume."}
+  ],
+  "priceRange": "R35,000 - R200,000 per integration | Monthly support: R5,000 - R20,000",
+  "qualifications": ["Sage Partner", "SAP Integration Certified", "API Development Experts"],
+  "yearsExperience": 8,
+  "guarantees": ["Integration SLA", "Data integrity guarantees", "Rollback capabilities"],
+  "clientResults": [
+    {"metric": "95% manual data entry eliminated", "description": "Retailer connected POS, inventory, and accounting systems"},
+    {"metric": "Real-time inventory visibility", "description": "Wholesaler integrated multiple warehouse systems"},
+    {"metric": "R800K annual savings", "description": "Manufacturer automated order-to-production flow"}
+  ],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&w=1920&q=80", "alt": "System integration Cape Town"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1200&q=80", "alt": "API integration"},
+      {"url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Data flow automation"}
+    ]
+  },
+  "faq": [
+    {"question": "Which systems can you integrate?", "answer": "We integrate virtually any system with APIs - Sage, SAP, Syspro, Pastel, QuickBooks, Shopify, WooCommerce, custom databases, and legacy systems."},
+    {"question": "Can you work with legacy systems without APIs?", "answer": "Yes, we use screen scraping, file-based integration, and database connections for legacy systems that lack modern APIs."},
+    {"question": "How long does integration take?", "answer": "Simple API integrations take 2-4 weeks. Complex multi-system integrations with custom logic take 8-16 weeks."}
+  ],
+  "ctaPhone": "+27 72 283 1551",
+  "ctaEmail": "loxly@smartaisolutions.co.za",
+  "ctaPrimary": "Get Free Integration Assessment",
+  "structuredData": {"serviceType": "ProfessionalService", "areaServed": ["Cape Town", "Western Cape", "South Africa"]}
+}

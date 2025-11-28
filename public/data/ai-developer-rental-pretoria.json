@@ -1,0 +1,42 @@
+{
+  "id": "ai-developer-rental-pretoria",
+  "service": "AI Developer Rental",
+  "serviceSlug": "ai-developer-rental",
+  "location": "Pretoria",
+  "locationSlug": "pretoria",
+  "serviceNiche": "Dedicated AI Development Resources",
+  "province": "Gauteng",
+  "pageTitle": "Hire AI Developer Pretoria - Dedicated AI Experts | Smart AI Solutions",
+  "metaDescription": "Rent dedicated AI developers in Pretoria. Expert AI engineers for machine learning, NLP & computer vision. From R50k/month. Government & enterprise.",
+  "heroHeadline": "Hire Elite AI Developers in Pretoria - South Africa's Administrative Capital",
+  "heroSubheadline": "Serving government, defense, and enterprise clients with top AI talent. Machine Learning, NLP experts from R50,000/month.",
+  "description": "Looking to hire dedicated AI developers in Pretoria? As South Africa's administrative capital, Pretoria hosts government departments, research institutions, and major enterprises requiring world-class AI talent. Smart AI Solutions connects you with elite AI engineering experts who become an exclusive part of your team.\n\nOur Pretoria-focused AI developers specialize in machine learning, natural language processing, computer vision, and deep learning. They understand the unique requirements of government projects, security protocols, and enterprise-grade deployments. Whether you're based in the CBD, Hatfield, Centurion, or Menlyn, our developers integrate seamlessly with your team.",
+  "shortDescription": "Hire dedicated AI developers in Pretoria. Expert ML engineers for government, research & enterprise. Flexible contracts from R50k/month.",
+  "benefits": [
+    {"title": "Government & Enterprise Experience", "description": "Developers experienced with SARS, DTI, and major government departments."},
+    {"title": "Security-Cleared Talent", "description": "Background-checked developers meeting government security requirements."},
+    {"title": "Research Institution Expertise", "description": "Working with CSIR, universities, and research organizations."},
+    {"title": "48-Hour Availability", "description": "Get matched with vetted AI developers quickly."},
+    {"title": "Full IP Ownership", "description": "All code and models belong to you."}
+  ],
+  "priceRange": "R50,000 - R180,000/month | R600 - R1,500/hour",
+  "qualifications": ["Security Clearance Eligible", "Government Project Experience", "6+ years experience"],
+  "yearsExperience": 8,
+  "guarantees": ["48-hour developer replacement", "100% IP ownership", "NDA compliance"],
+  "clientResults": [
+    {"metric": "2000% productivity improvement", "description": "Government department automated document processing"},
+    {"metric": "R2.8M annual savings", "description": "Enterprise deployed predictive maintenance AI"}
+  ],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&w=1920&q=80", "alt": "AI developer in Pretoria"},
+    "gallery": [{"url": "https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-4.0.3&w=1200&q=80", "alt": "AI team"}]
+  },
+  "faq": [
+    {"question": "Do you work with government departments?", "answer": "Yes, our developers have experience with government projects and can meet security requirements."},
+    {"question": "Can developers work on-site in Pretoria?", "answer": "Yes, we offer on-site, hybrid, and remote arrangements."}
+  ],
+  "ctaPhone": "+27 72 283 1551",
+  "ctaEmail": "loxly@smartaisolutions.co.za",
+  "ctaPrimary": "Book Free Consultation",
+  "structuredData": {"serviceType": "ProfessionalService", "areaServed": ["Pretoria", "Tshwane", "Gauteng", "South Africa"]}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ai-developer-rental-johannesburg",
+  "service": "AI Developer Rental",
+  "serviceSlug": "ai-developer-rental",
+  "location": "Johannesburg",
+  "locationSlug": "johannesburg",
+  "serviceNiche": "Dedicated AI Development Resources",
+  "province": "Gauteng",
+  "pageTitle": "Hire AI Developer Johannesburg - Dedicated AI Experts | Smart AI Solutions",
+  "metaDescription": "Rent dedicated AI developers in Johannesburg. Expert AI engineers for machine learning, NLP & computer vision. From R50k/month. Free consultation.",
+  "heroHeadline": "Hire Elite AI Developers in Johannesburg - Ready in 48 Hours",
+  "heroSubheadline": "Access Africa's top AI talent: Machine Learning, NLP, Computer Vision experts. Serving Johannesburg and greater Gauteng.",
+  "description": "Looking to hire dedicated AI developers in Johannesburg? As Africa's financial powerhouse, Johannesburg businesses demand world-class AI talent. Smart AI Solutions connects you with elite AI engineering experts who become an exclusive part of your team. Our Johannesburg-focused AI developers specialize in machine learning, natural language processing, computer vision, and deep learning. Whether you're a fintech startup in Sandton or an enterprise in the CBD, our developers integrate seamlessly with your team. With flexible engagement models from R50,000/month, access top 5% AI talent.",
+  "shortDescription": "Hire dedicated AI developers in Johannesburg. Expert machine learning engineers for Gauteng's leading businesses. Flexible contracts from R50k/month.",
+  "benefits": [
+    {"title": "Africa's Top AI Talent", "description": "Access Johannesburg's best AI developers with expertise across industries."},
+    {"title": "Gauteng Business Understanding", "description": "Our developers understand South African business challenges."},
+    {"title": "Enterprise-Ready", "description": "Experienced with JSE-listed companies, banks, and large enterprises."},
+    {"title": "48-Hour Availability", "description": "Get matched with vetted AI developers within 24-48 hours."},
+    {"title": "Cost-Effective Excellence", "description": "World-class AI expertise at competitive South African rates."}
+  ],
+  "priceRange": "R50,000 - R180,000/month | R600 - R1,500/hour",
+  "qualifications": ["AWS ML Certified", "Google Cloud ML Engineer", "TensorFlow Developer", "6+ years experience"],
+  "yearsExperience": 8,
+  "guarantees": ["48-hour developer replacement", "100% IP ownership", "30-day cancellation", "2-week trial period"],
+  "clientResults": [
+    {"metric": "2000% productivity improvement", "description": "Johannesburg retailer automated inventory management"},
+    {"metric": "R3.2M annual savings", "description": "Mining company deployed predictive maintenance AI"}
+  ],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&w=1920&q=80", "alt": "AI developer in Johannesburg"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-4.0.3&w=1200&q=80", "alt": "AI development team"},
+      {"url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1200&q=80", "alt": "ML dashboard"}
+    ]
+  },
+  "faq": [
+    {"question": "How quickly can I hire an AI developer in Johannesburg?", "answer": "Interview pre-vetted developers within 24-48 hours."},
+    {"question": "Do you work with Johannesburg enterprises?", "answer": "Yes, we serve startups to JSE-listed companies across Gauteng."}
+  ],
+  "ctaPhone": "+27 72 283 1551",
+  "ctaEmail": "loxly@smartaisolutions.co.za",
+  "ctaPrimary": "Book Free Consultation",
+  "structuredData": {"serviceType": "ProfessionalService", "areaServed": ["Johannesburg", "Gauteng", "South Africa"]}
+}

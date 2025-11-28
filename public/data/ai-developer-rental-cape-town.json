@@ -1,0 +1,45 @@
+{
+  "id": "ai-developer-rental-cape-town",
+  "service": "AI Developer Rental",
+  "serviceSlug": "ai-developer-rental",
+  "location": "Cape Town",
+  "locationSlug": "cape-town",
+  "serviceNiche": "Dedicated AI Development Resources",
+  "province": "Western Cape",
+  "pageTitle": "Hire AI Developer Cape Town - Dedicated AI Experts | Smart AI Solutions",
+  "metaDescription": "Rent dedicated AI developers in Cape Town. Expert AI engineers for machine learning, NLP & computer vision. Flexible hiring from R50k/month. Free consultation.",
+  "heroHeadline": "Hire Elite AI Developers in Cape Town - Ready in 48 Hours",
+  "heroSubheadline": "Access top 5% AI talent: Machine Learning, NLP, Computer Vision experts working exclusively for you. From R50,000/month.",
+  "description": "Looking to hire dedicated AI developers in Cape Town? Smart AI Solutions connects you with elite AI engineering talent who become an exclusive part of your team. Based in the heart of Cape Town, our dedicated AI developers specialize in machine learning, natural language processing, computer vision, and deep learning. They integrate seamlessly with your existing team, working exclusively on your projects. With flexible engagement models starting from 1 month, you can scale your AI development capacity based on project demands. We've helped Cape Town businesses achieve an average of 2000% productivity improvement through strategic AI implementation.",
+  "shortDescription": "Hire dedicated AI developers in Cape Town. Expert machine learning engineers working exclusively for your business. Flexible monthly contracts from R50k.",
+  "benefits": [
+    {"title": "Elite AI Talent Pool - Top 5%", "description": "Access rigorously vetted AI developers with proven expertise in TensorFlow, PyTorch, and modern ML frameworks."},
+    {"title": "Zero Recruitment Overhead", "description": "Get matched with the perfect AI developer in 48 hours, ready to start immediately."},
+    {"title": "Flexible Engagement Models", "description": "Choose hourly, part-time, or full-time dedicated developers."},
+    {"title": "Full Code Ownership & IP Protection", "description": "All code and models belong 100% to you."},
+    {"title": "Cost Savings of 40-60%", "description": "Get Silicon Valley-caliber AI expertise at South African rates."}
+  ],
+  "priceRange": "R50,000 - R180,000/month | R600 - R1,500/hour",
+  "qualifications": ["AWS ML Certified", "Google Cloud ML Engineer", "TensorFlow Developer", "6+ years experience"],
+  "yearsExperience": 8,
+  "guarantees": ["48-hour developer replacement", "100% IP ownership", "30-day cancellation", "2-week trial period"],
+  "clientResults": [
+    {"metric": "2000% productivity improvement", "description": "E-commerce client automated product categorization"},
+    {"metric": "R2.4M annual savings", "description": "Logistics company deployed predictive maintenance AI"}
+  ],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&w=1920&q=80", "alt": "AI developer in Cape Town"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-4.0.3&w=1200&q=80", "alt": "AI development team"},
+      {"url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1200&q=80", "alt": "ML dashboard"}
+    ]
+  },
+  "faq": [
+    {"question": "How quickly can I hire an AI developer in Cape Town?", "answer": "Interview pre-vetted developers within 24-48 hours. Start work within 1-2 days."},
+    {"question": "Do I own the code developed?", "answer": "Yes, 100%. All code and intellectual property belong entirely to you."}
+  ],
+  "ctaPhone": "+27 72 283 1551",
+  "ctaEmail": "loxly@smartaisolutions.co.za",
+  "ctaPrimary": "Book Free Consultation",
+  "structuredData": {"serviceType": "ProfessionalService", "areaServed": ["Cape Town", "Western Cape", "South Africa"]}
+}

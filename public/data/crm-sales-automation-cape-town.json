@@ -1,0 +1,48 @@
+{
+  "id": "crm-sales-automation-cape-town",
+  "service": "CRM & Sales Automation",
+  "serviceSlug": "crm-sales-automation",
+  "location": "Cape Town",
+  "locationSlug": "cape-town",
+  "serviceNiche": "AI-Powered Sales Intelligence",
+  "province": "Western Cape",
+  "pageTitle": "CRM Sales Automation Cape Town - 150% Lead Conversion | Smart AI",
+  "metaDescription": "AI-powered CRM and sales automation for Cape Town businesses. Lead scoring, pipeline automation, follow-up sequences. 150% conversion increase. Free demo.",
+  "heroHeadline": "CRM & Sales Automation Cape Town - Turn Leads Into Revenue",
+  "heroSubheadline": "AI-powered lead scoring, pipeline automation, and intelligent follow-ups. 150% conversion increase for Cape Town businesses.",
+  "description": "Supercharge your sales with CRM & Sales Automation in Cape Town. Smart AI Solutions implements AI-powered sales intelligence that prioritizes your best leads, automates follow-ups, and helps your sales team close more deals faster.\n\nOur Cape Town clients have achieved 150% increases in lead conversion by focusing on AI-scored hot leads instead of cold calling everyone. We integrate with your existing CRM (HubSpot, Salesforce, Pipedrive, Zoho) to add intelligent automation without disrupting your workflow.",
+  "shortDescription": "CRM & sales automation for Cape Town businesses. AI-powered lead scoring, pipeline automation, follow-up sequences. 150% conversion increase.",
+  "benefits": [
+    {"title": "150% Lead Conversion Increase", "description": "AI identifies and prioritizes leads most likely to convert."},
+    {"title": "Automated Follow-Up Sequences", "description": "Never miss a follow-up. AI triggers perfectly-timed touchpoints."},
+    {"title": "Pipeline Intelligence", "description": "Predict deal outcomes and identify at-risk opportunities."},
+    {"title": "CRM Integration", "description": "Works with HubSpot, Salesforce, Pipedrive, Zoho, and others."},
+    {"title": "Sales Activity Automation", "description": "Automate data entry, meeting scheduling, and task management."},
+    {"title": "Real-Time Analytics", "description": "Track sales performance with AI-powered dashboards."}
+  ],
+  "priceRange": "Setup: R25,000 - R100,000 | Monthly: R5,000 - R20,000",
+  "qualifications": ["CRM Certified Partners", "Sales AI Specialists", "HubSpot & Salesforce Experts"],
+  "yearsExperience": 6,
+  "guarantees": ["Measurable conversion improvement", "CRM data integrity", "30-day satisfaction guarantee"],
+  "clientResults": [
+    {"metric": "150% lead conversion increase", "description": "B2B company implemented AI lead scoring and prioritization"},
+    {"metric": "40% shorter sales cycle", "description": "Sales team automated follow-ups and task management"},
+    {"metric": "R2.1M additional revenue", "description": "Real estate agency closed more deals with pipeline intelligence"}
+  ],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&w=1920&q=80", "alt": "Sales team using CRM automation Cape Town"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1556761175-b413da4baf72?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Sales dashboard"},
+      {"url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Lead analytics"}
+    ]
+  },
+  "faq": [
+    {"question": "Which CRMs do you integrate with?", "answer": "We integrate with HubSpot, Salesforce, Pipedrive, Zoho, and most popular CRM platforms. Custom integrations are also available."},
+    {"question": "How does AI lead scoring work?", "answer": "AI analyzes historical data to identify patterns in leads that converted. New leads are scored based on how closely they match successful patterns."},
+    {"question": "Will this work with our existing sales process?", "answer": "Yes, we enhance your existing CRM and processes with AI automation, not replace them."}
+  ],
+  "ctaPhone": "+27 72 283 1551",
+  "ctaEmail": "loxly@smartaisolutions.co.za",
+  "ctaPrimary": "Get Free Sales Audit",
+  "structuredData": {"serviceType": "ProfessionalService", "areaServed": ["Cape Town", "Western Cape", "South Africa"]}
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ai-developer-rental-durban",
+  "service": "AI Developer Rental",
+  "serviceSlug": "ai-developer-rental",
+  "location": "Durban",
+  "locationSlug": "durban",
+  "serviceNiche": "Dedicated AI Development Resources",
+  "province": "KwaZulu-Natal",
+  "pageTitle": "Hire AI Developer Durban - Dedicated AI Experts | Smart AI Solutions",
+  "metaDescription": "Rent dedicated AI developers in Durban. Expert AI engineers for logistics, manufacturing & shipping. From R50k/month. Free consultation.",
+  "heroHeadline": "Hire Elite AI Developers in Durban - KwaZulu-Natal's AI Partner",
+  "heroSubheadline": "Serving port logistics, manufacturing, and tourism with top AI talent. Machine Learning, NLP experts from R50,000/month.",
+  "description": "Looking to hire dedicated AI developers in Durban? As South Africa's busiest port city, Durban businesses in logistics, manufacturing, and tourism require specialized AI talent. Smart AI Solutions connects you with elite AI engineering experts who understand the unique challenges of KwaZulu-Natal industries.\n\nOur Durban-focused AI developers specialize in supply chain optimization, predictive maintenance, computer vision for quality control, and customer service automation. Whether you're in the CBD, Umhlanga, or the industrial areas, our developers deliver production-ready AI solutions.",
+  "shortDescription": "Hire dedicated AI developers in Durban. Expert ML engineers for logistics, manufacturing & tourism. Flexible contracts from R50k/month.",
+  "benefits": [
+    {"title": "Logistics & Supply Chain AI", "description": "Optimize port operations, route planning, and inventory with AI."},
+    {"title": "Manufacturing Intelligence", "description": "Predictive maintenance, quality control, and production optimization."},
+    {"title": "Tourism & Hospitality AI", "description": "Customer service automation and personalization for tourism businesses."},
+    {"title": "48-Hour Availability", "description": "Get matched with vetted AI developers quickly."},
+    {"title": "Full IP Ownership", "description": "All code and models belong to you."}
+  ],
+  "priceRange": "R50,000 - R180,000/month | R600 - R1,500/hour",
+  "qualifications": ["Supply Chain AI Experience", "Manufacturing AI", "6+ years experience"],
+  "yearsExperience": 8,
+  "guarantees": ["48-hour developer replacement", "100% IP ownership", "30-day cancellation"],
+  "clientResults": [
+    {"metric": "R3.5M annual savings", "description": "Logistics company optimized port operations with AI"},
+    {"metric": "35% efficiency improvement", "description": "Manufacturer deployed predictive maintenance"}
+  ],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&w=1920&q=80", "alt": "AI developer in Durban"},
+    "gallery": [{"url": "https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-4.0.3&w=1200&q=80", "alt": "AI team"}]
+  },
+  "faq": [
+    {"question": "Do you have logistics AI experience?", "answer": "Yes, our developers have implemented supply chain, route optimization, and port logistics AI solutions."},
+    {"question": "Can developers work on manufacturing AI?", "answer": "Yes, we have expertise in predictive maintenance, quality control, and production optimization AI."}
+  ],
+  "ctaPhone": "+27 72 283 1551",
+  "ctaEmail": "loxly@smartaisolutions.co.za",
+  "ctaPrimary": "Book Free Consultation",
+  "structuredData": {"serviceType": "ProfessionalService", "areaServed": ["Durban", "KwaZulu-Natal", "South Africa"]}
+}
