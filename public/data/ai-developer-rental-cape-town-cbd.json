@@ -34,7 +34,16 @@
   ],
   "heroHeadline": "Hire Elite AI Developers in Cape Town CBD - Ready in 48 Hours",
   "heroSubheadline": "Access top 5% AI talent in Cape Town's business hub: Machine Learning, NLP, Computer Vision experts working exclusively for you. From R50,000/month.",
-  "heroImage": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?q=80&w=2000",
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "AI Developer working on code"
+    },
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-4.0.3&w=1200&q=80", "alt": "AI development team"},
+      {"url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1200&q=80", "alt": "ML dashboard"}
+    ]
+  },
   "heroCtaPrimary": "Book Free Consultation",
   "heroCtaSecondary": "View AI Developer Profiles",
   "description": "Looking to hire dedicated AI developers in Cape Town CBD? Smart AI Solutions connects you with elite AI engineering talent based in South Africa's legislative capital who become an exclusive part of your team. Unlike traditional hiring, our AI developer rental service gives you immediate access to pre-vetted, highly skilled AI experts without the overhead of full-time employment.\n\nOur dedicated AI developers specialise in machine learning, natural language processing, computer vision, and deep learning. They integrate seamlessly with your existing team, working exclusively on your projects under your direction. Whether you need to build intelligent applications, implement predictive analytics, or deploy AI-powered automation, our developers bring the expertise to turn your AI vision into reality.\n\nWith flexible engagement models starting from 1 month, you can scale your AI development capacity up or down based on project demands. Our developers work in your timezone (SAST), use your tools, and align with your processes. You get the benefits of top-tier AI talent without recruitment fees, employee benefits, or long-term commitments. Based in Cape Town with clients across South Africa, we've helped businesses achieve an average of 2000% productivity improvement through strategic AI implementation.",

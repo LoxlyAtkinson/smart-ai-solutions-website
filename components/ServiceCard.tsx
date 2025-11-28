@@ -22,9 +22,9 @@ export default function ServiceCard({
 }: ServiceCardProps) {
   return (
     <Link href={`/s/${id}`} className="block group">
-      <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 h-full flex flex-col">
+      <div className="card-theme overflow-hidden h-full flex flex-col">
         {/* Image */}
-        <div className="relative h-48 bg-gradient-to-br from-blue-500 to-purple-600">
+        <div className="relative h-48 gradient-bg">
           {heroImage?.url && (
             <Image
               src={heroImage.url}
@@ -36,7 +36,7 @@ export default function ServiceCard({
           )}
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
           <div className="absolute bottom-4 left-4 right-4">
-            <span className="inline-block bg-blue-600 text-white text-xs font-medium px-2 py-1 rounded">
+            <span className="inline-block bg-accent-cyan text-white text-xs font-medium px-2 py-1 rounded">
               {location}
             </span>
           </div>
@@ -44,10 +44,10 @@ export default function ServiceCard({
 
         {/* Content */}
         <div className="p-6 flex-1 flex flex-col">
-          <h3 className="font-bold text-xl text-gray-900 mb-2 group-hover:text-blue-600 transition-colors">
+          <h3 className="font-bold text-xl text-theme-primary mb-2 group-hover:text-accent-cyan transition-colors">
             {service}
           </h3>
-          <p className="text-gray-600 text-sm mb-4 line-clamp-3 flex-1">
+          <p className="text-theme-secondary text-sm mb-4 line-clamp-3 flex-1">
             {shortDescription}
           </p>
 
@@ -55,7 +55,7 @@ export default function ServiceCard({
           {benefits && benefits.length > 0 && (
             <div className="flex flex-wrap gap-2 mb-4">
               {benefits.slice(0, 3).map((benefit, idx) => (
-                <span key={idx} className="inline-block bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded">
+                <span key={idx} className="inline-block bg-theme-tertiary text-theme-secondary text-xs px-2 py-1 rounded">
                   {benefit.title}
                 </span>
               ))}
@@ -63,13 +63,13 @@ export default function ServiceCard({
           )}
 
           {/* Price & CTA */}
-          <div className="flex justify-between items-center pt-4 border-t border-gray-100">
+          <div className="flex justify-between items-center pt-4 border-t border-theme-primary">
             {priceRange && (
-              <span className="text-sm text-gray-500">
+              <span className="text-sm text-theme-tertiary">
                 From {priceRange.split('|')[0].trim().split('-')[0].trim()}
               </span>
             )}
-            <span className="text-blue-600 font-medium text-sm group-hover:underline">
+            <span className="text-accent-cyan font-medium text-sm group-hover:underline">
               Learn More →
             </span>
           </div>

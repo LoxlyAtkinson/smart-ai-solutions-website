@@ -32,7 +32,7 @@
   ],
   "heroHeadline": "Predictive Analytics Cape Town CBD - Know Your Future Before It Happens",
   "heroSubheadline": "Forecast demand, predict churn, detect anomalies, optimize inventory. ML-powered insights that drive profitability. From R35,000.",
-  "heroImage": "data analytics dashboard with predictive charts and forecasting graphs",
+  "heroImage": "data analytics dashboard predictive forecasting charts",
   "heroCtaPrimary": "Book Free Analytics Consultation",
   "heroCtaSecondary": "View Pricing & Use Cases",
   "description": "Transform your business decisions with predictive analytics in Cape Town CBD. While your competitors rely on gut instinct and historical reports, you'll know what's coming next with machine learning-powered forecasting and prediction. Smart AI Solutions delivers enterprise-grade predictive analytics that forecast demand, predict customer churn, detect anomalies, optimize inventory, and assess risk with remarkable accuracy.\n\nOur predictive models analyze your historical data, identify hidden patterns, and generate actionable forecasts that inform strategic decisions. Whether you need to predict next quarter's sales, identify customers at risk of churning, forecast inventory requirements, or detect fraudulent transactions, our custom ML models deliver the insights you need to stay ahead. We've helped Cape Town businesses achieve 45% reductions in customer churn, R2.4M in annual cost savings, and 89% forecast accuracy.\n\nBased in Cape Town serving businesses across South Africa, we implement end-to-end predictive analytics solutions including data preparation, model development, deployment, and monitoring. Our solutions integrate seamlessly with your existing systems, providing real-time predictions through dashboards, APIs, and automated alerts. Stop reacting to problems after they happen. Start predicting and preventing them with AI-powered analytics.",
@@ -217,7 +217,6 @@
       "rating": 5
     }
   ],
-  "heroImage": "data analytics dashboard predictive forecasting charts",
   "gallery": [
     "business intelligence dashboard with trend graphs",
     "predictive analytics model performance metrics",
@@ -302,6 +301,18 @@
       {
         "name": "Enterprise Predictive Analytics Suite",
         "priceRange": "R150,000-R250,000"
+      }
+    ]
+  },
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Data analytics dashboard"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Data analytics dashboard - gallery 1"
       }
     ]
   }

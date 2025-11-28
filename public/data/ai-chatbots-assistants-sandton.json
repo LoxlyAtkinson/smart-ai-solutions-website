@@ -34,7 +34,7 @@
   ],
   "heroHeadline": "Elite AI Chatbots for Sandton - Where Premium Service Meets AI Excellence",
   "heroSubheadline": "Deliver world-class customer experiences worthy of Africa's richest square mile. Enterprise AI chatbots with white-glove implementation.",
-  "heroImage": "Luxury AI chatbot interface with premium branding and analytics",
+  "heroImage": "Premium AI chatbot interface with luxury branding",
   "heroCtaPrimary": "Book Premium Consultation",
   "heroCtaSecondary": "View Premium Portfolio",
   "description": "Sandton's premium brands demand exceptional customer service. Smart AI Solutions delivers elite AI chatbot and virtual assistant solutions that match the sophistication of Africa's wealthiest business district. Our enterprise-grade conversational AI serves high-net-worth clients with the same level of personalization and attention they expect from premium brands.\n\nFrom luxury retail flagships in Sandton City to multinational corporations in Sandton Central and private banking firms in Rosebank, our AI chatbots handle complex, nuanced conversations that preserve brand prestige. Advanced NLP understands subtle context, sentiment, and intent - distinguishing between a VIP client seeking immediate assistance and a prospect requiring thoughtful nurturing.\n\nOur white-glove implementation includes dedicated account management, custom AI training on your premium brand voice, seamless integration with enterprise systems, and ongoing optimization to maintain excellence. Sandton businesses achieve 98% query automation while elevating customer satisfaction scores by 40%. Join prestigious Sandton brands delivering premium customer experiences at scale through intelligent automation.",
@@ -221,7 +221,6 @@
       "rating": 5
     }
   ],
-  "heroImage": "Premium AI chatbot interface with luxury branding",
   "gallery": [
     "Executive analytics dashboard for premium brands",
     "VIP client recognition and routing system",
@@ -308,6 +307,18 @@
       {
         "name": "Bespoke Luxury AI System",
         "priceRange": "Custom premium pricing"
+      }
+    ]
+  },
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "AI Chatbot customer service"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "AI Chatbot customer service - gallery 1"
       }
     ]
   }

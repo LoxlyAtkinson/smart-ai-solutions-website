@@ -32,7 +32,7 @@
   ],
   "heroHeadline": "Build AI-Ready Teams - Not AI Dependency",
   "heroSubheadline": "Comprehensive AI enablement: capability audits, hands-on workshops, custom playbooks & ongoing coaching. Your team masters AI in 30 days.",
-  "heroImage": "AI training workshop team collaborative learning",
+  "heroImage": "team collaborative AI training workshop professional setting",
   "heroCtaPrimary": "Book Free AI Capability Assessment",
   "heroCtaSecondary": "View Training Programs",
   "description": "Stop outsourcing your AI future. Build internal AI capability that compounds over time with our AI Team Enablement programme in Johannesburg CBD. Smart AI Solutions transforms your existing team into confident, competent AI power users who can identify opportunities, implement solutions, and drive continuous innovation without external dependency.\n\nOur comprehensive enablement framework starts with an AI capability audit to benchmark current skills and identify gaps. We then deliver hands-on workshops covering prompt engineering, AI tool selection, automation design, and ethical AI governance. Your team receives custom playbooks tailored to your industry, complete with proven automation recipes, security protocols, and ROI frameworks.\n\nUnlike generic AI training, we embed practical learning within your actual workflows. Teams practice on real projects, receive ongoing coaching, and build a sustainable AI practice. Serving businesses in Johannesburg and across Gauteng, we've helped organizations achieve 300% productivity improvements by enabling teams to leverage AI tools effectively. Investment in team enablement delivers 10x ROI versus perpetual consulting fees.",
@@ -225,7 +225,6 @@
       "rating": 5
     }
   ],
-  "heroImage": "team collaborative AI training workshop professional setting",
   "gallery": [
     "AI training workshop team collaborative learning",
     "business professionals learning AI tools",
@@ -310,6 +309,18 @@
       {
         "name": "Enterprise AI Enablement",
         "priceRange": "Custom pricing"
+      }
+    ]
+  },
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Team collaboration and AI training"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Team collaboration and AI training - gallery 1"
       }
     ]
   }

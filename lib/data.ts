@@ -128,6 +128,113 @@ export function getAllLocations(): Location[] {
   }
 }
 
+// Service image mapping for consolidated cards
+export const SERVICE_IMAGES: Record<string, { url: string; alt: string }> = {
+  'ai-developer-rental': {
+    url: 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&w=800&q=80',
+    alt: 'AI Developer working on code'
+  },
+  'ai-team-enablement': {
+    url: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&w=800&q=80',
+    alt: 'Team collaboration and AI training'
+  },
+  'ai-chatbots-assistants': {
+    url: 'https://images.unsplash.com/photo-1531746790731-6c087fecd65a?ixlib=rb-4.0.3&w=800&q=80',
+    alt: 'AI Chatbot customer service'
+  },
+  'process-automation': {
+    url: 'https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?ixlib=rb-4.0.3&w=800&q=80',
+    alt: 'Business process automation'
+  },
+  'predictive-analytics': {
+    url: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=800&q=80',
+    alt: 'Data analytics dashboard'
+  },
+  'crm-sales-automation': {
+    url: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&w=800&q=80',
+    alt: 'CRM and sales dashboard'
+  },
+  'whatsapp-business-automation': {
+    url: 'https://images.unsplash.com/photo-1611746872915-64382b5c76da?ixlib=rb-4.0.3&w=800&q=80',
+    alt: 'WhatsApp business messaging'
+  },
+  'ai-integration-services': {
+    url: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&w=800&q=80',
+    alt: 'System integration and APIs'
+  },
+  'data-analytics-reporting': {
+    url: 'https://images.unsplash.com/photo-1543286386-713bdd548da4?ixlib=rb-4.0.3&w=800&q=80',
+    alt: 'Data analytics and reporting'
+  },
+  'operations-logistics-ai': {
+    url: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&w=800&q=80',
+    alt: 'Logistics and operations'
+  }
+};
+
+// Consolidated service type for featured section
+export interface ConsolidatedService {
+  serviceSlug: string;
+  serviceName: string;
+  shortDescription: string;
+  locations: string[];
+  priceRangeMin: string;
+  priceRangeMax: string;
+  image: { url: string; alt: string };
+  pageCount: number;
+}
+
+// Get consolidated services (grouped by service type)
+export function getConsolidatedServices(): ConsolidatedService[] {
+  const pages = getAllServicePages();
+  const grouped: Record<string, ServicePage[]> = {};
+
+  // Group by service slug
+  pages.forEach(page => {
+    if (!grouped[page.serviceSlug]) {
+      grouped[page.serviceSlug] = [];
+    }
+    grouped[page.serviceSlug].push(page);
+  });
+
+  // Convert to consolidated format
+  return Object.entries(grouped).map(([slug, servicePages]) => {
+    // Extract all prices to find min/max
+    const prices: number[] = [];
+    servicePages.forEach(p => {
+      if (p.priceRange) {
+        const matches = p.priceRange.match(/R[\d,]+/g);
+        if (matches) {
+          matches.forEach(m => {
+            const num = parseInt(m.replace(/[R,]/g, ''));
+            if (!isNaN(num)) prices.push(num);
+          });
+        }
+      }
+    });
+
+    const minPrice = prices.length > 0 ? Math.min(...prices) : 0;
+    const maxPrice = prices.length > 0 ? Math.max(...prices) : 0;
+
+    const firstPage = servicePages[0];
+    const locations = [...new Set(servicePages.map(p => p.location))];
+
+    return {
+      serviceSlug: slug,
+      serviceName: firstPage.service,
+      shortDescription: firstPage.shortDescription,
+      locations,
+      priceRangeMin: minPrice > 0 ? `R${minPrice.toLocaleString()}` : 'Contact us',
+      priceRangeMax: maxPrice > 0 ? `R${maxPrice.toLocaleString()}` : '',
+      image: SERVICE_IMAGES[slug] || {
+        url: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&w=800&q=80',
+        alt: firstPage.service
+      },
+      pageCount: servicePages.length
+    };
+  });
+}
+
 // Get business profile
 export function getBusinessProfile(): BusinessProfile {
   const defaults: BusinessProfile = {

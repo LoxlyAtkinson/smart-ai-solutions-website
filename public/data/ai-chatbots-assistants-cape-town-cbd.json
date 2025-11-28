@@ -34,7 +34,7 @@
   ],
   "heroHeadline": "AI Chatbots That Handle 98% of Customer Queries - Live in 7 Days",
   "heroSubheadline": "24/7 AI-powered customer service for Cape Town CBD businesses. Multi-channel support, NLP conversations, CRM integration. From R15,000.",
-  "heroImage": "AI chatbot conversation interface with customer service automation",
+  "heroImage": "AI chatbot interface showing natural conversation with customer",
   "heroCtaPrimary": "Get Free Chatbot Demo",
   "heroCtaSecondary": "View Pricing & Features",
   "description": "Transform your customer service in Cape Town CBD with AI chatbots and virtual assistants that work 24/7/365. Smart AI Solutions delivers intelligent conversational AI systems that automate 98% of customer queries while maintaining natural, human-like interactions. Our AI chatbots handle support tickets, lead qualification, appointment booking, product recommendations, and order tracking across web, WhatsApp, email, and social media channels.\n\nUnlike basic rule-based chatbots, our NLP-powered assistants understand context, sentiment, and intent. They learn from every conversation, continuously improving response accuracy and customer satisfaction. When complex issues arise, seamless human handoff ensures customers never feel abandoned. Integration with your CRM, helpdesk, and business systems means every conversation is tracked, analyzed, and optimized.\n\nBased in Cape Town serving businesses across South Africa, we've helped companies reduce support costs by 67% while improving response times from hours to seconds. Our comprehensive chatbot solutions include AI development, multi-channel deployment, system integration, team training, and ongoing optimization. Get your AI assistant live in 7 days and start delivering exceptional customer experiences at scale.",
@@ -218,7 +218,6 @@
       "rating": 5
     }
   ],
-  "heroImage": "AI chatbot interface showing natural conversation with customer",
   "gallery": [
     "AI chatbot conversation flow diagram",
     "multi-channel chatbot deployment dashboard",
@@ -303,6 +302,18 @@
       {
         "name": "Enterprise Chatbot System",
         "priceRange": "Custom pricing"
+      }
+    ]
+  },
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "AI Chatbot customer service"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "AI Chatbot customer service - gallery 1"
       }
     ]
   }

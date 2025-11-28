@@ -32,7 +32,7 @@
   ],
   "heroHeadline": "Predictive Analytics Johannesburg - Turn Data Into Accurate Future Predictions",
   "heroSubheadline": "Forecast demand, predict churn, detect anomalies, assess risk. ML-powered analytics delivering 89% accuracy. From R35,000.",
-  "heroImage": "business intelligence dashboard with predictive analytics charts",
+  "heroImage": "business intelligence predictive analytics dashboard",
   "heroCtaPrimary": "Book Free Analytics Consultation",
   "heroCtaSecondary": "View Pricing & Use Cases",
   "description": "Transform your Johannesburg business with predictive analytics that forecasts what's coming next. While competitors rely on outdated reports and gut instinct, you'll make data-driven decisions powered by machine learning that predicts demand, identifies at-risk customers, detects anomalies, and optimizes operations with 89% accuracy. Smart AI Solutions delivers enterprise-grade predictive analytics to businesses across Gauteng.\n\nOur custom ML models analyze your historical data to uncover hidden patterns and generate actionable forecasts. Whether you're an e-commerce business needing demand forecasting, a SaaS company wanting to reduce churn, a financial services firm requiring risk assessment, or a manufacturer optimizing maintenance schedules, our predictive models deliver the insights you need. We've helped Johannesburg businesses achieve R2.4M in annual savings, 45% churn reduction, and 89% forecast accuracy.\n\nBased in Cape Town serving Johannesburg's thriving business community, we implement end-to-end predictive analytics solutions including data preparation, model development, deployment, and continuous monitoring. Our solutions integrate with your existing systems, delivering real-time predictions through dashboards, APIs, and automated alerts. Stop reacting to yesterday's problems. Start predicting and preventing tomorrow's challenges with AI-powered analytics.",
@@ -217,7 +217,6 @@
       "rating": 5
     }
   ],
-  "heroImage": "business intelligence predictive analytics dashboard",
   "gallery": [
     "data analytics dashboard with forecasting graphs",
     "predictive model performance metrics visualization",
@@ -302,6 +301,18 @@
       {
         "name": "Enterprise Predictive Analytics Suite",
         "priceRange": "R150,000-R250,000"
+      }
+    ]
+  },
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Data analytics dashboard"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Data analytics dashboard - gallery 1"
       }
     ]
   }

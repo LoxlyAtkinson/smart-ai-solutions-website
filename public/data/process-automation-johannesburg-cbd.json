@@ -32,7 +32,7 @@
   ],
   "heroHeadline": "Process Automation Johannesburg CBD - Automate at Africa's Business Hub",
   "heroSubheadline": "RPA, workflow automation & AI document processing for Johannesburg's financial and corporate sectors. 2000% productivity gains. 99.9% accuracy.",
-  "heroImage": "automated business workflow digital transformation",
+  "heroImage": "robotic process automation enterprise workflow",
   "heroCtaPrimary": "Get Free Process Automation Audit",
   "heroCtaSecondary": "Calculate Your Automation ROI",
   "description": "Johannesburg CBD businesses are leading Africa's automation revolution, leveraging RPA and intelligent workflow automation to compete globally while operating locally. Smart AI Solutions brings enterprise-grade process automation to South Africa's financial and corporate powerhouse, helping companies in Sandton, Rosebank, and the CBD eliminate manual work and achieve extraordinary efficiency gains.\n\nOur process automation solutions transform how Johannesburg's financial services, professional services, and corporate operations function. From automating complex financial reconciliations and regulatory reporting to streamlining HR onboarding and customer service workflows, our intelligent automation handles it all. Businesses are reclaiming thousands of hours monthly, reducing operational costs by 70%, and scaling without proportional headcount increases—critical advantages in Johannesburg's competitive business environment.\n\nUnlike rigid legacy automation, our solutions include AI-powered document processing, human-in-the-loop exception handling, and seamless integration with enterprise systems prevalent in Johannesburg: SAP, Oracle, Salesforce, and proprietary banking platforms. Whether you're a JSE-listed company, financial services firm, or growing SME, our automation expertise helps you operate with the efficiency of global competitors while maintaining the agility of local businesses. We've helped Johannesburg companies achieve 2000% productivity improvements and typical ROI within 4-6 months.",
@@ -232,7 +232,6 @@
       "rating": 5
     }
   ],
-  "heroImage": "robotic process automation enterprise workflow",
   "gallery": [
     "enterprise RPA bot dashboard interface",
     "financial reconciliation automation workflow",
@@ -318,6 +317,18 @@
       {
         "name": "Managed Automation Services",
         "priceRange": "R15,000-R75,000/month"
+      }
+    ]
+  },
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Business process automation"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Business process automation - gallery 1"
       }
     ]
   }

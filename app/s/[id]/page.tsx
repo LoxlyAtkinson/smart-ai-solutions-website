@@ -47,9 +47,9 @@ export default async function ServicePage({ params }: PageProps) {
   }
 
   return (
-    <div>
+    <div className="bg-theme-primary transition-colors duration-300">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-slate-900 via-blue-900 to-purple-900 text-white py-20 lg:py-28">
+      <section className="relative gradient-bg text-white py-20 lg:py-28">
         {page.images?.heroImage?.url && (
           <div className="absolute inset-0">
             <Image
@@ -64,18 +64,18 @@ export default async function ServicePage({ params }: PageProps) {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <div className="flex items-center gap-2 mb-4">
-              <Link href="/services" className="text-blue-300 hover:text-blue-200">
+              <Link href="/services" className="text-cyan-300 hover:text-cyan-200">
                 Services
               </Link>
               <span className="text-gray-400">/</span>
-              <Link href={`/locations/${page.locationSlug}`} className="text-blue-300 hover:text-blue-200">
+              <Link href={`/locations/${page.locationSlug}`} className="text-cyan-300 hover:text-cyan-200">
                 {page.location}
               </Link>
             </div>
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
               {page.heroHeadline}
             </h1>
-            <p className="text-xl text-gray-300 mb-8">
+            <p className="text-xl text-gray-100 mb-8">
               {page.heroSubheadline}
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
@@ -83,7 +83,7 @@ export default async function ServicePage({ params }: PageProps) {
                 href="https://calendly.com/loxly-lbtec/ai-partnership"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-4 rounded-lg font-medium text-lg hover:opacity-90 transition text-center"
+                className="bg-white text-cyan-600 px-8 py-4 rounded-lg font-medium text-lg hover:bg-gray-100 transition text-center"
               >
                 {page.ctaPrimary || 'Book Free Consultation'}
               </a>
@@ -102,26 +102,26 @@ export default async function ServicePage({ params }: PageProps) {
 
       {/* Price & Quick Info */}
       {(page.priceRange || page.yearsExperience) && (
-        <section className="py-8 bg-white border-b">
+        <section className="py-8 bg-theme-card border-b border-theme-primary transition-colors duration-300">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex flex-wrap gap-8 justify-center">
               {page.priceRange && (
                 <div className="text-center">
-                  <div className="text-sm text-gray-500">Starting from</div>
-                  <div className="text-2xl font-bold text-blue-600">
+                  <div className="text-sm text-theme-tertiary">Starting from</div>
+                  <div className="text-2xl font-bold text-accent-cyan">
                     {page.priceRange.split('|')[0].trim().split('-')[0].trim()}
                   </div>
                 </div>
               )}
               {page.yearsExperience && (
                 <div className="text-center">
-                  <div className="text-sm text-gray-500">Years Experience</div>
-                  <div className="text-2xl font-bold text-blue-600">{page.yearsExperience}+</div>
+                  <div className="text-sm text-theme-tertiary">Years Experience</div>
+                  <div className="text-2xl font-bold text-accent-cyan">{page.yearsExperience}+</div>
                 </div>
               )}
               <div className="text-center">
-                <div className="text-sm text-gray-500">Location</div>
-                <div className="text-2xl font-bold text-blue-600">{page.location}</div>
+                <div className="text-sm text-theme-tertiary">Location</div>
+                <div className="text-2xl font-bold text-accent-cyan">{page.location}</div>
               </div>
             </div>
           </div>
@@ -129,12 +129,12 @@ export default async function ServicePage({ params }: PageProps) {
       )}
 
       {/* Description */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-theme-secondary transition-colors duration-300">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-gray-900 mb-6">
+          <h2 className="text-3xl font-bold text-theme-primary mb-6">
             About {page.service} in {page.location}
           </h2>
-          <div className="prose prose-lg max-w-none text-gray-600">
+          <div className="prose prose-lg max-w-none text-theme-secondary">
             <p>{page.description}</p>
           </div>
         </div>
@@ -142,21 +142,21 @@ export default async function ServicePage({ params }: PageProps) {
 
       {/* Benefits */}
       {page.benefits && page.benefits.length > 0 && (
-        <section className="py-16 bg-white">
+        <section className="py-16 bg-theme-primary transition-colors duration-300">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl font-bold text-gray-900 mb-12 text-center">
+            <h2 className="text-3xl font-bold text-theme-primary mb-12 text-center">
               Key Benefits
             </h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               {page.benefits.map((benefit, idx) => (
-                <div key={idx} className="bg-gray-50 p-6 rounded-xl">
-                  <div className="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg flex items-center justify-center mb-4">
+                <div key={idx} className="card-theme p-6">
+                  <div className="w-12 h-12 gradient-bg rounded-lg flex items-center justify-center mb-4">
                     <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                     </svg>
                   </div>
-                  <h3 className="font-bold text-lg text-gray-900 mb-2">{benefit.title}</h3>
-                  <p className="text-gray-600">{benefit.description}</p>
+                  <h3 className="font-bold text-lg text-theme-primary mb-2">{benefit.title}</h3>
+                  <p className="text-theme-secondary">{benefit.description}</p>
                 </div>
               ))}
             </div>
@@ -166,16 +166,16 @@ export default async function ServicePage({ params }: PageProps) {
 
       {/* Client Results */}
       {page.clientResults && page.clientResults.length > 0 && (
-        <section className="py-16 bg-slate-900 text-white">
+        <section className="py-16 bg-theme-secondary transition-colors duration-300">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl font-bold mb-12 text-center">
+            <h2 className="text-3xl font-bold text-theme-primary mb-12 text-center">
               Proven Results
             </h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               {page.clientResults.map((result, idx) => (
-                <div key={idx} className="bg-white/10 p-6 rounded-xl text-center">
-                  <div className="text-3xl font-bold text-blue-400 mb-2">{result.metric}</div>
-                  <p className="text-gray-300">{result.description}</p>
+                <div key={idx} className="card-theme p-6 text-center">
+                  <div className="text-3xl font-bold text-accent-cyan mb-2">{result.metric}</div>
+                  <p className="text-theme-secondary">{result.description}</p>
                 </div>
               ))}
             </div>
@@ -185,19 +185,19 @@ export default async function ServicePage({ params }: PageProps) {
 
       {/* Guarantees */}
       {page.guarantees && page.guarantees.length > 0 && (
-        <section className="py-16 bg-gray-50">
+        <section className="py-16 bg-theme-primary transition-colors duration-300">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">
+            <h2 className="text-3xl font-bold text-theme-primary mb-8 text-center">
               Our Guarantees
             </h2>
-            <div className="bg-white rounded-xl shadow-lg p-8">
+            <div className="card-theme p-8">
               <ul className="space-y-4">
                 {page.guarantees.map((guarantee, idx) => (
                   <li key={idx} className="flex items-start gap-3">
                     <svg className="w-6 h-6 text-green-500 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                     </svg>
-                    <span className="text-gray-700">{guarantee}</span>
+                    <span className="text-theme-secondary">{guarantee}</span>
                   </li>
                 ))}
               </ul>
@@ -208,16 +208,16 @@ export default async function ServicePage({ params }: PageProps) {
 
       {/* FAQ */}
       {page.faq && page.faq.length > 0 && (
-        <section className="py-16 bg-white">
+        <section className="py-16 bg-theme-secondary transition-colors duration-300">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl font-bold text-gray-900 mb-12 text-center">
+            <h2 className="text-3xl font-bold text-theme-primary mb-12 text-center">
               Frequently Asked Questions
             </h2>
             <div className="space-y-6">
               {page.faq.map((item, idx) => (
-                <div key={idx} className="bg-gray-50 rounded-xl p-6">
-                  <h3 className="font-bold text-lg text-gray-900 mb-2">{item.question}</h3>
-                  <p className="text-gray-600">{item.answer}</p>
+                <div key={idx} className="card-theme p-6">
+                  <h3 className="font-bold text-lg text-theme-primary mb-2">{item.question}</h3>
+                  <p className="text-theme-secondary">{item.answer}</p>
                 </div>
               ))}
             </div>
@@ -226,7 +226,7 @@ export default async function ServicePage({ params }: PageProps) {
       )}
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-blue-600 to-purple-600 text-white">
+      <section className="py-20 gradient-bg text-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">
             Ready for {page.service} in {page.location}?
@@ -239,7 +239,7 @@ export default async function ServicePage({ params }: PageProps) {
               href="https://calendly.com/loxly-lbtec/ai-partnership"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-white text-blue-600 px-8 py-4 rounded-lg font-medium text-lg hover:bg-gray-100 transition"
+              className="bg-white text-cyan-600 px-8 py-4 rounded-lg font-medium text-lg hover:bg-gray-100 transition"
             >
               Book Free Consultation
             </a>

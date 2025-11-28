@@ -34,7 +34,7 @@
   ],
   "heroHeadline": "Enterprise AI Chatbots for Johannesburg - Handle 10,000+ Queries Monthly",
   "heroSubheadline": "Intelligent customer service automation for Africa's financial hub. NLP-powered conversations, multi-channel deployment, seamless CRM integration.",
-  "heroImage": "Professional AI chatbot dashboard showing automated customer conversations",
+  "heroImage": "Enterprise AI chatbot dashboard with real-time analytics",
   "heroCtaPrimary": "Schedule Enterprise Demo",
   "heroCtaSecondary": "View Case Studies",
   "description": "Johannesburg's leading businesses trust Smart AI Solutions for enterprise-grade AI chatbots and virtual assistants. As Africa's financial capital demands world-class customer service, our AI-powered solutions deliver instant support across every channel - website, WhatsApp, social media, and email. Handle thousands of simultaneous conversations without hiring additional staff.\n\nOur NLP-powered chatbots understand complex queries in context, process requests in multiple languages, and learn continuously from every interaction. Whether you're a financial services firm handling compliance queries, a retail chain managing product inquiries, or a B2B enterprise qualifying leads, our AI assistants integrate seamlessly with your existing systems. From CRM platforms to helpdesk software, every conversation enriches your customer data.\n\nServing Johannesburg's business district with implementations across Sandton, Rosebank, and the CBD, we've helped enterprises reduce support costs by 67% while improving customer satisfaction scores by 35%. Our chatbot solutions scale with your growth, handling peak volumes during promotions or crises without breaking stride. Get your AI assistant operational in 7 days and join Johannesburg's AI-powered customer service revolution.",
@@ -227,7 +227,6 @@
       "rating": 5
     }
   ],
-  "heroImage": "Enterprise AI chatbot dashboard with real-time analytics",
   "gallery": [
     "Enterprise chatbot conversation analytics dashboard",
     "Multi-channel AI assistant deployment interface",
@@ -313,6 +312,18 @@
       {
         "name": "Custom Enterprise Chatbot System",
         "priceRange": "Custom enterprise pricing"
+      }
+    ]
+  },
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "AI Chatbot customer service"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "AI Chatbot customer service - gallery 1"
       }
     ]
   }

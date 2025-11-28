@@ -32,7 +32,7 @@
   ],
   "heroHeadline": "Process Automation in Cape Town CBD - Eliminate 95% of Manual Tasks",
   "heroSubheadline": "RPA, workflow automation & AI-powered document processing. Achieve 2000% productivity gains while reducing errors by 99%. Free process audit.",
-  "heroImage": "workflow automation digital business process dashboard",
+  "heroImage": "workflow automation digital process dashboard",
   "heroCtaPrimary": "Get Free Process Automation Audit",
   "heroCtaSecondary": "See Automation ROI Calculator",
   "description": "Transform your Cape Town CBD business with intelligent process automation that eliminates repetitive manual work and delivers extraordinary productivity gains. Smart AI Solutions implements cutting-edge RPA (Robotic Process Automation), workflow automation, and AI-powered document processing that turns hours of manual labor into seconds of automated execution.\n\nOur process automation solutions handle data entry, document processing, invoice management, customer onboarding, report generation, and complex multi-step workflows—all without human intervention. Businesses in Cape Town CBD are achieving 2000% productivity improvements by automating repetitive tasks that previously consumed entire teams. Our automation systems work 24/7 with 99.9% accuracy, eliminating human error while freeing your team to focus on strategic, high-value work.\n\nUnlike traditional automation that breaks when processes change, our intelligent systems include human-in-the-loop capabilities for exceptions, learn from corrections, and adapt to evolving business rules. Whether you're processing thousands of invoices monthly, onboarding hundreds of customers, or managing complex approval workflows, our automation solutions integrate seamlessly with your existing systems—from spreadsheets to enterprise ERPs. Based in Cape Town serving businesses across South Africa, we've helped companies reclaim thousands of hours monthly through strategic process automation.",
@@ -231,7 +231,6 @@
       "rating": 5
     }
   ],
-  "heroImage": "workflow automation digital process dashboard",
   "gallery": [
     "robotic process automation bot interface",
     "business workflow diagram automation",
@@ -316,6 +315,18 @@
       {
         "name": "Ongoing Automation Support",
         "priceRange": "R8,500-R45,000/month"
+      }
+    ]
+  },
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Business process automation"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Business process automation - gallery 1"
       }
     ]
   }
