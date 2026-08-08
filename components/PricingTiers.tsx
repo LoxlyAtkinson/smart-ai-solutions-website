@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import posthog from 'posthog-js';
 
 const PRICING_TIERS = [
   {
@@ -130,6 +131,7 @@ export default function PricingTiers() {
                     : 'btn-outline'
                   }
                 `}
+                onClick={() => posthog.capture('pricing_tier_selected', { tier_name: tier.name, tier_price: tier.price })}
               >
                 {tier.cta}
               </a>

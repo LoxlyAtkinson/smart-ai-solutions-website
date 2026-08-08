@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import posthog from 'posthog-js';
 
 const SOLUTIONS = [
   {
@@ -75,6 +76,15 @@ const SOLUTIONS = [
 export default function UniversalSolutions() {
   const [expandedCard, setExpandedCard] = useState<string | null>(null);
 
+  const toggleSolution = (slug: string) => {
+    const isExpanding = expandedCard !== slug;
+    setExpandedCard(isExpanding ? slug : null);
+
+    if (isExpanding) {
+      posthog.capture('solution_details_expanded', { solution_slug: slug });
+    }
+  };
+
   return (
     <section className="py-20 bg-theme-primary">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -97,7 +107,7 @@ export default function UniversalSolutions() {
                 card-theme p-6 transition-all duration-300 cursor-pointer
                 ${expandedCard === solution.slug ? 'ring-2 ring-accent-cyan' : ''}
               `}
-              onClick={() => setExpandedCard(expandedCard === solution.slug ? null : solution.slug)}
+              onClick={() => toggleSolution(solution.slug)}
             >
               {/* Header */}
               <div className="flex items-start justify-between mb-4">

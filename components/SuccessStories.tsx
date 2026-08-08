@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import posthog from 'posthog-js';
 
 const SUCCESS_STORIES = [
   {
@@ -64,6 +65,10 @@ export default function SuccessStories() {
   }, [isAutoPlaying]);
 
   const goToSlide = (index: number) => {
+    posthog.capture('success_story_selected', {
+      navigation_method: 'dot',
+      story_industry: SUCCESS_STORIES[index].industry,
+    });
     setCurrentIndex(index);
     setIsAutoPlaying(false);
     // Resume auto-play after 10 seconds
@@ -71,13 +76,23 @@ export default function SuccessStories() {
   };
 
   const goToPrev = () => {
-    setCurrentIndex((prev) => (prev - 1 + SUCCESS_STORIES.length) % SUCCESS_STORIES.length);
+    const previousIndex = (currentIndex - 1 + SUCCESS_STORIES.length) % SUCCESS_STORIES.length;
+    posthog.capture('success_story_selected', {
+      navigation_method: 'previous',
+      story_industry: SUCCESS_STORIES[previousIndex].industry,
+    });
+    setCurrentIndex(previousIndex);
     setIsAutoPlaying(false);
     setTimeout(() => setIsAutoPlaying(true), 10000);
   };
 
   const goToNext = () => {
-    setCurrentIndex((prev) => (prev + 1) % SUCCESS_STORIES.length);
+    const nextIndex = (currentIndex + 1) % SUCCESS_STORIES.length;
+    posthog.capture('success_story_selected', {
+      navigation_method: 'next',
+      story_industry: SUCCESS_STORIES[nextIndex].industry,
+    });
+    setCurrentIndex(nextIndex);
     setIsAutoPlaying(false);
     setTimeout(() => setIsAutoPlaying(true), 10000);
   };
