@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useState } from 'react';
 import { SERVICES, KEY_LOCATIONS } from '@/lib/constants';
 import ThemeToggle from './ThemeToggle';
+import posthog from 'posthog-js';
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -104,6 +105,7 @@ export default function Header() {
               target="_blank"
               rel="noopener noreferrer"
               className="btn-gradient"
+              onClick={() => posthog.capture('consultation_cta_clicked', { placement: 'header_desktop' })}
             >
               Book Consultation
             </a>
@@ -142,6 +144,7 @@ export default function Header() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-gradient text-center"
+                onClick={() => posthog.capture('consultation_cta_clicked', { placement: 'header_mobile' })}
               >
                 Book Consultation
               </a>
